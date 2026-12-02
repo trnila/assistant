@@ -33,6 +33,7 @@ class Location(StrEnum):
     Centrum = ("Centrum",)
     Vitkovice = ("Vítkovice",)
     Olomouc = ("Olomouc",)
+    Roznov = ("Rožnov",)
 
 
 @dataclass
@@ -695,6 +696,16 @@ def namaste_ostrava(dom: Node) -> Foods:
 
 @restaurant("Frankie's Pub", "https://www.menicka.cz/api/iframe/?id=7080", Location.Centrum)
 def frankies_pub(dom: Node) -> Foods:
+    yield from menicka_parser(dom)
+
+
+@restaurant("Travinář", "https://www.menicka.cz/api/iframe/?id=2875", Location.Roznov)
+def travinar(dom: Node) -> Foods:
+    yield from menicka_parser(dom)
+
+
+@restaurant("U Jasana", "https://www.menicka.cz/api/iframe/?id=4218", Location.Roznov)
+def u_jasana(dom: Node) -> Foods:
     yield from menicka_parser(dom)
 
 
