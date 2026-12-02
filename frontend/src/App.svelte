@@ -70,6 +70,12 @@
             distance: 1500,
             location: "Centrum",
           },
+          {
+            lat: 49.4585,
+            lon: 18.143,
+            distance: 5000,
+            location: "Rožnov",
+          },
         ];
         for (const place of places) {
           const d = distance(lat, lon, place.lat, place.lon);
