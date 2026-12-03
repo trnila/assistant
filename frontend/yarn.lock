@@ -373,9 +373,9 @@ source-map-js@^1.2.4:
   integrity sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==
 
 svelte@^5.0.0:
-  version "5.60.0"
-  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.60.0.tgz#6a3de3c37e50bb1ebc74c2778a0f40ed6f1759c0"
-  integrity sha512-bDTfmx+ShVS/q+spRLZ5DEHGzdOivIMlWzapnDO/SonFmL5QhRPhs6E/RsnkIyjLYwFCctXlre0uFLFUQGoKmQ==
+  version "5.60.1"
+  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.60.1.tgz#37bb94658b3b24b39c59144d75a125ee2f9e99fd"
+  integrity sha512-wQ9xYVUpR7d0tsFkpX1CZ+FlHGA9JItXDjtx2aJwnrVbav5RyGciZuN+RsdKSMrRnUIVRUH7X83sqYBW/yFZJQ==
   dependencies:
     "@jridgewell/remapping" "^2.3.5"
     "@jridgewell/sourcemap-codec" "^1.6.0"
