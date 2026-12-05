@@ -3,9 +3,9 @@
 
 
 "@iconify/svelte@^5.0.0":
-  version "5.2.4"
-  resolved "https://registry.yarnpkg.com/@iconify/svelte/-/svelte-5.2.4.tgz#c3db19acb7b2963893620f935f76baa3a62f0d27"
-  integrity sha512-rKIsZikeLb2D30WaOoA/B5ggwm9KelOu0gXizmPHCjcwBNNm6+AGi+16gQ9HNEfm6MvMQqEuGKcp068ZeAsiNw==
+  version "5.2.5"
+  resolved "https://registry.yarnpkg.com/@iconify/svelte/-/svelte-5.2.5.tgz#c97124389dd312db3a5c4afea42835dfbd667c74"
+  integrity sha512-NaWPXgANsGqPgWFO09vAvHBVmQLlsasDnkLijiNKroh/HU7kpRthFh25yF1HSLBKVtmlg2UFPbYEncTJQCUi4Q==
   dependencies:
     "@iconify/types" "^2.0.0"
 
