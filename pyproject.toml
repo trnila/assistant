@@ -8,7 +8,7 @@ readme = "README.md"
 dependencies = [
     "httpx>=0.29,<0.30",
     "selectolax>=1,<1.1",
-    "fastapi[standard]>=0.166,<0.167",
+    "fastapi[standard]>=0.167,<0.168",
     "uvicorn[standard]>=0.56,<0.57",
     "redis[hiredis]>=8,<9",
 ]
