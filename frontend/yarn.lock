@@ -159,9 +159,9 @@
   integrity sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==
 
 acorn@^8.18.0:
-  version "8.19.0"
-  resolved "https://registry.yarnpkg.com/acorn/-/acorn-8.19.0.tgz#6b26fd97ce1cc9dc50bdf7ad305e9f1384d4f28a"
-  integrity sha512-oJlA3XiRm7Cyk6qFD2Jn8ak9B7jSy0qy00ADO3+8dpT0LSjFihQYv4C02LFCSYJV3Q37xYwwRy5m+IpIiUzqWw==
+  version "8.19.2"
+  resolved "https://registry.yarnpkg.com/acorn/-/acorn-8.19.2.tgz#1430fc0ea61aee5d6efad95312ea49670515cd9c"
+  integrity sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==
 
 aria-query@5.3.1:
   version "5.3.1"
@@ -373,9 +373,9 @@ source-map-js@^1.2.4:
   integrity sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==
 
 svelte@^5.0.0:
-  version "5.60.2"
-  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.60.2.tgz#82e6753497fa8c24f3bb8ce58295e78418b51b80"
-  integrity sha512-AlsscDbX17QNh1MV4ZO/7a8XpjDrWTDX8Wv3QjHzFATvC7NL+z/PRvu0poBAkVZe8dvpvieGBqcJio7aopkh0A==
+  version "5.61.0"
+  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.61.0.tgz#23739a20dfa9ca0ae9ad0ef3145c502284a03cf1"
+  integrity sha512-XRrFBqxmxrG3E/XYjxjq0fplc+fjIS//mR6+3jJqybxWoClOMQ+zmByv/j1nY5oLwLfTvZCzBjbMCDLq5wdNUA==
   dependencies:
     "@jridgewell/remapping" "^2.3.5"
     "@jridgewell/sourcemap-codec" "^1.6.0"
