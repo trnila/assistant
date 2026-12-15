@@ -9,7 +9,7 @@ dependencies = [
     "httpx>=0.29,<0.30",
     "selectolax>=1,<1.1",
     "fastapi[standard]>=0.168,<0.169",
-    "uvicorn[standard]>=0.56,<0.57",
+    "uvicorn[standard]>=0.57,<0.58",
     "redis[hiredis]>=8,<9",
 ]
 
