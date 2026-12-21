@@ -12,7 +12,7 @@ jobs:
     steps:
     - uses: actions/checkout@v7
     - uses: astral-sh/setup-uv@v10.4.2
-    - uses: j178/prek-action@v3.1.2
+    - uses: j178/prek-action@v3.1.3
 
   build_frontend:
     runs-on: ubuntu-latest
